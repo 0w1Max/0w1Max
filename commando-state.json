@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "version": "2.8.6",
-  "date": "2026-12-12",
-  "location": "desert",
-  "seed": 49,
-  "previousDate": "2026-12-11",
-  "previousLocation": "coast",
+  "date": "2026-12-13",
+  "location": "industrial",
+  "seed": 5,
+  "previousDate": "2026-12-12",
+  "previousLocation": "desert",
   "fixture": false,
-  "calendarDays": 371,
-  "calendarLastDate": "2026-12-12",
-  "svgSha256": "46461454d1d882802c1d7ceb056fa457472ec0ab6f35e430053e5ee97c9228f2"
+  "calendarDays": 365,
+  "calendarLastDate": "2026-12-13",
+  "svgSha256": "3e5dd1895acb9a21ba986c4e8705f9d43953e6314c764f53c1cdf7a16412fa9a"
 }
